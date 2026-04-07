@@ -1,0 +1,26 @@
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.app{
+  border: 2px solid rgb(0, 0, 0);
+  height: 300px;
+  width: 250px;
+  margin: 10px;
+ 
+ }
+
+img{
+  width: 250px;
+}
+
+.data{
+  text-align: center;
+}
+
+h1{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
